@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tom's Thanksgiving Dash</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2b180a;
+    height: 100%;
+    font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+  }
+  #game {
+    width: min(1280px, 100vw);
+    height: auto;
+    aspect-ratio: 1280 / 720;
+    display: block;
+    background: #ffb347;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+  }
+  #hint {
+    color: #ffd98a;
+    font-size: 14px;
+    margin-top: 10px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<p id="hint">Tom the Turkey is on the run from Farmer Harlan — jump the fences, duck the knives, dodge the oven, reach the Freedom Gate.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
